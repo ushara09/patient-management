@@ -1,8 +1,6 @@
-package com.patient.patient_management.controller;
+package com.patient.patient_management.exception;
 
 import com.patient.patient_management.dto.ApiErrorResponse;
-import com.patient.patient_management.exception.DuplicateResourceException;
-import com.patient.patient_management.exception.ResourceNotFoundException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;
