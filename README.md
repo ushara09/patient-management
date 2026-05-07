@@ -34,3 +34,7 @@ npm install && npm run dev
 
 - Frontend: `http://localhost:5173/dashboard`
 - API Docs: `http://localhost:8080/swagger-ui.html`
+
+## Jar File
+
+- url: `https://drive.google.com/file/d/12cJqtnIy6ygS0Yh218KRTeFq9JwnfESY/view?usp=sharing`
